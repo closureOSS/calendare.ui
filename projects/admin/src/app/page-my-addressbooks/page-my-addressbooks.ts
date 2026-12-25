@@ -29,6 +29,9 @@ import { HlmButtonImports } from '@spartan-ng/helm/button';
       matContactsFillOutline,
     })
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './page-my-addressbooks.html',
 })
 export class PageMyAddressbooks {

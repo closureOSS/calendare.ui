@@ -56,6 +56,9 @@ export interface PrincipalSearchForm {
       matFilterAltFillOutline, matFilterAltOffFillOutline,
     }),
   ],
+  host: {
+    class: 'block',
+  },
   templateUrl: './page-list-principals.html',
 })
 export class PageListPrincipals {

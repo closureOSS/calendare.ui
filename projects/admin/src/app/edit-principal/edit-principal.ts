@@ -42,6 +42,9 @@ import { InputTimezone } from '../a9uitemplate/input-timezone/input-timezone';
     IconPrincipalType,
     TranslocoDirective,
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './edit-principal.html',
 })
 export class EditPrincipal {

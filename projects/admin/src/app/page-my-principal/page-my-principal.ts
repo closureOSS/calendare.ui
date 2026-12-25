@@ -20,6 +20,9 @@ import { hlmH4 } from '@spartan-ng/helm/typography';
     EditEmailConfirm,
     TranslocoDirective
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './page-my-principal.html',
 })
 export class PageMyPrincipal {

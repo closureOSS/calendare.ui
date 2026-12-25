@@ -15,11 +15,11 @@ import { HlmButtonImports } from '@spartan-ng/helm/button';
     LanguageMenu,
     TranslocoDirective,
   ],
-   providers: [
+  providers: [
     provideIcons({
       matLanguageOutline,
     }),
   ],
   templateUrl: './language-switcher-button.html',
 })
-export class LanguageSwitcherButton {}
+export class LanguageSwitcherButton { }

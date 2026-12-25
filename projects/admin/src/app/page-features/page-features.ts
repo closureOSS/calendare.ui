@@ -6,6 +6,9 @@ import { ViewVersion } from '../view-version/view-version';
   imports: [
     ViewVersion,
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './page-features.html',
 })
 export class PageFeatures {

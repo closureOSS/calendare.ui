@@ -18,6 +18,9 @@ import { HlmCardImports } from '@spartan-ng/helm/card';
     NavigateBackButton,
     TranslocoDirective,
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './create-principal.html',
 })
 export class CreatePrincipal {

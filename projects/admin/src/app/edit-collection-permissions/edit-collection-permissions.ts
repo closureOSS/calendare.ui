@@ -32,6 +32,9 @@ import { HlmCardImports } from '@spartan-ng/helm/card';
       matRestartAltOutline,
     }),
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './edit-collection-permissions.html',
 })
 export class EditCollectionPermissions {

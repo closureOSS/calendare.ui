@@ -48,6 +48,9 @@ import { IconPrincipalType } from '../widgets/icon-principal-type/icon-principal
       matRestoreFromTrashFillOutline,
     }),
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './edit-privileges.html',
 })
 export class EditPrivileges {

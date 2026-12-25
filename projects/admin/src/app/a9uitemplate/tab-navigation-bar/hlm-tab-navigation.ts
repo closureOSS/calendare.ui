@@ -14,7 +14,7 @@ export class HlmTabNavigationMenuLink {
   constructor() {
     classes(
       () =>
-        "data-[active=true]:focus:bg-gray-400 data-[active=true]:hover:bg-gray-400 data-[active=true]:bg-gray-200 data-[active=true]:border-b-3  data-[active=true]:border-gray-500 focus-visible:ring-ring/50 hover:bg-gray-200 focus:bg-gray-200 flex items-center gap-1.5 rounded-sm p-2 px-4 -mb-3 text-sm transition-all outline-none focus-visible:ring-3 focus-visible:outline-1 [&_ng-icon:not([class*='text-'])]:text-[length:--spacing(4)]",
+        "data-[active=true]:focus:bg-sidebar-accent data-[active=true]:hover:bg-sidebar-accent data-[active=true]:bg-sidebar-accent border-b-2 border-transparent data-[active=true]:border-sidebar-foreground focus-visible:ring-sidebar-ring hover:bg-sidebar-accent hover:text-sidebar-accent-foreground focus:bg-sidebar-accent data-[disabled=true]:text-muted-foreground/60 data-[disabled=true]:bg-transparent flex items-center gap-3 rounded-t p-2 px-6 text-sm transition-all outline-none focus-visible:ring-3 focus-visible:outline-1 [&_ng-icon:not([class*='text-'])]:text-[length:--spacing(4)]",
     );
   }
 }
