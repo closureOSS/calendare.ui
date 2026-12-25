@@ -4,7 +4,6 @@ import { TranslocoDirective, TranslocoService } from '@jsverse/transloco';
 import { HintBox } from '../a9uitemplate/hint-box/hint-box';
 import { email, form, FormField, FormRoot, readonly, required } from '@angular/forms/signals';
 import { usernameConfig } from '../widgets/form-username-config';
-import { HlmAutocompleteImports } from '@spartan-ng/helm/autocomplete';
 import { HlmButtonImports } from '@spartan-ng/helm/button';
 import { HlmButtonGroupImports } from '@spartan-ng/helm/button-group';
 import { HlmCheckboxImports } from '@spartan-ng/helm/checkbox';

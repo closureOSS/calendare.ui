@@ -10,6 +10,9 @@ import { HlmButtonImports } from '@spartan-ng/helm/button';
     HlmButtonImports,
     TranslocoDirective,
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './page-not-found.html',
 })
 export class PageNotFound {

@@ -48,6 +48,9 @@ import { hlmH4 } from '@spartan-ng/helm/typography';
       matRestoreFromTrashFillOutline,
     }),
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './edit-members.html',
 })
 export class EditMembers {

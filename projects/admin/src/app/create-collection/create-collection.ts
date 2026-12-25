@@ -47,6 +47,9 @@ import { HlmInputGroupImports } from '@spartan-ng/helm/input-group';
       matShuffleOutline, matShuffleFillOutline,
     }),
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './create-collection.html',
 })
 export class CreateCollection {

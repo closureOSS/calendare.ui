@@ -23,12 +23,15 @@ import { SiteTitle } from "../a9uitemplate/site-title/site-title";
     FloatingActionBar,
     TranslocoDirective,
     SiteTitle
-],
+  ],
   viewProviders: [
     provideIcons({
-       matCreateNewFolderOutline,
+      matCreateNewFolderOutline,
     })
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './page-my-collections.html',
 })
 export class PageMyCollections {

@@ -34,6 +34,9 @@ import { matRestartAltOutline } from '@ng-icons/material-symbols/outline';
       matRestartAltOutline,
     }),
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './edit-principal-permissions.html',
 })
 export class EditPrincipalPermissions {

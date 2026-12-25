@@ -40,7 +40,10 @@ import { InputTimezone } from "../a9uitemplate/input-timezone/input-timezone";
     FieldError,
     TranslocoDirective,
     InputTimezone
-],
+  ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './edit-collection.html',
 })
 export class EditCollection {

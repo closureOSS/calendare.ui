@@ -47,6 +47,9 @@ import { HlmLabelImports } from '@spartan-ng/helm/label';
       matAddBoxFillOutline,
     }),
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './page-principal.html',
 })
 export class PagePrincipal {

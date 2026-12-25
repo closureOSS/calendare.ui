@@ -29,6 +29,9 @@ import { SiteTitle } from "../a9uitemplate/site-title/site-title";
       matCalendarAddOnOutline,
     })
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './page-my-calendars.html',
 })
 export class PageMyCalendars {

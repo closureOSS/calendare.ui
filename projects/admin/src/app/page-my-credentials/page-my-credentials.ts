@@ -15,6 +15,9 @@ import { SiteTitle } from '../a9uitemplate/site-title/site-title';
     CreateCredentialButton,
     SiteTitle,
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './page-my-credentials.html',
 })
 export class PageMyCredentials {

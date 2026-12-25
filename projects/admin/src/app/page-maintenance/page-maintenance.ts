@@ -17,6 +17,9 @@ import { SiteTitle } from '../a9uitemplate/site-title/site-title';
     SiteTitle,
     TranslocoDirective,
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './page-maintenance.html',
 })
 export class PageMaintenance {

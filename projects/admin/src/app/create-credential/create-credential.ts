@@ -43,6 +43,9 @@ import { CredentialDialogProvider } from '../dialog-credential-created/credentia
   providers:[
     CredentialDialogProvider,
   ],
+  host: {
+    class: 'block sm:p-4',
+  },
   templateUrl: './create-credential.html',
 })
 export class CreateCredential {
