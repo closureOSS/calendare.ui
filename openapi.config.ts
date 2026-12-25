@@ -1,7 +1,7 @@
 import { GeneratorConfig } from 'ng-openapi';
 import { HttpResourcePlugin } from '@ng-openapi/http-resource';
 
-export default {
+const config: GeneratorConfig = {
   input: '../calendare/openapi.json',
   output: './projects/admin/src/api',
   clientName: 'CalendareApi',
@@ -10,4 +10,7 @@ export default {
     dateType: 'Date',
     enumStyle: 'enum'
   }
-} as GeneratorConfig;
+};
+
+export default config;
+

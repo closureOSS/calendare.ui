@@ -14,7 +14,7 @@ import { SiteSearch } from "../site-search/site-search";
     ThemeSwitcherButton,
     TranslocoDirective,
     SiteSearch,
-],
+  ],
   host: {
     class: 'flex w-full items-center justify-between z-50',
   },

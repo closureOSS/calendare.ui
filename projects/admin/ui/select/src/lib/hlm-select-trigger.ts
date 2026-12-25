@@ -11,7 +11,7 @@ import { lucideChevronDown } from '@ng-icons/lucide';
 import { BrnFieldControlDescribedBy } from '@spartan-ng/brain/field';
 import { BrnSelectTrigger } from '@spartan-ng/brain/select';
 import { hlm } from '@spartan-ng/helm/utils';
-import type { ClassValue } from 'clsx';
+import type { ClassValue } from 'cn';
 
 @Component({
   selector: 'hlm-select-trigger',
@@ -33,7 +33,7 @@ import type { ClassValue } from 'clsx';
       <ng-content />
       <ng-icon
         name="lucideChevronDown"
-        class="text-muted-foreground ms-auto text-[length:--spacing(4)]"
+        class="text-muted-foreground text-[length:--spacing(4)] ms-auto"
       />
     </button>
   `,

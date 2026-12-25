@@ -15,10 +15,9 @@ import { HlmButtonGroupImports } from '@spartan-ng/helm/button-group';
     HlmButtonGroupImports,
   ],
   host: {
-    '[class]': "inline() ? 'relative block overflow-x-auto sticky top-0 z-2 @container' : 'relative block overflow-x-auto sticky top-0 z-2 @container pb-5 -mt-4 sm:-m-4'",
+    'class': 'relative block overflow-x-auto sticky top-0 z-2 @container',
   },
   templateUrl: './floating-filter-bar.html',
 })
 export class FloatingFilterBar {
-  inline = input<boolean>(false, { transform: booleanAttribute })
 }

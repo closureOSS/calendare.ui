@@ -5,7 +5,7 @@ import { booleanAttribute, Component, input } from '@angular/core';
   ],
   selector: 'a9-tab-navigation-bar',
   host: {
-    '[class]': "inline() ? 'relative block overflow-x-auto sticky top-0 z-2 @container' : 'relative block overflow-x-auto sticky top-0 z-2 @container pb-5 -mt-4 sm:-m-4'",
+    'class': 'relative block overflow-x-auto m-0 sticky top-0 z-3 @container bg-sidebar border-sidebar-accent border-1',
   },
   templateUrl: './tab-navigation-bar.html',
 })

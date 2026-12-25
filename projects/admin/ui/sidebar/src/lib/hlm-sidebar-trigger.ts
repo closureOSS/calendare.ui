@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, inject, input } from '@angular/core';
 import { NgIcon, provideIcons } from '@ng-icons/core';
-import { matLeftPanelCloseOutline } from '@ng-icons/material-symbols/outline';
+import { matLeftPanelCloseOutline, matLeftPanelOpenOutline } from '@ng-icons/material-symbols/outline';
 import { HlmButton, provideBrnButtonConfig } from '@spartan-ng/helm/button';
 import { HlmSidebarService } from './hlm-sidebar.service';
 
@@ -10,7 +10,7 @@ import { HlmSidebarService } from './hlm-sidebar.service';
   exportAs: 'hlmSidebarTrigger',
   imports: [NgIcon],
   providers: [
-    provideIcons({ matLeftPanelCloseOutline }),
+    provideIcons({ matLeftPanelCloseOutline, matLeftPanelOpenOutline, }),
     provideBrnButtonConfig({ variant: 'ghost', size: 'icon-sm' }),
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -21,7 +21,7 @@ import { HlmSidebarService } from './hlm-sidebar.service';
     '(click)': '_onClick()',
   },
   template: `
-    <ng-icon name="matLeftPanelCloseOutline" />
+    <ng-icon [name]="_sidebarService.state() === 'expanded' ? 'matLeftPanelCloseOutline' : 'matLeftPanelOpenOutline'" />
     <span class="sr-only">{{ srOnlyText() }}</span>
   `,
 })

@@ -1,4 +1,4 @@
-import { Injectable, signal } from "@angular/core";
+import { Injectable, Service, signal } from "@angular/core";
 
 @Injectable()
 export class CurrentUserInfo {
@@ -16,3 +16,7 @@ export class CurrentUserInfo {
     this.picture.set(null);
   }
 }
+
+
+@Service()
+export class NoUserInfo { }
